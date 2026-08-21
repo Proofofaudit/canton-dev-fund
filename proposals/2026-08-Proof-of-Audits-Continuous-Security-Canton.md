@@ -6,7 +6,11 @@
 | Org | Proof of Audits |
 | Status | Draft |
 | Created | 2026-08-21 |
-| PR | (add link after PR opened) |
+| PR | https://github.com/canton-foundation/canton-dev-fund/pull/653 |
+| Champion | Seeking Champion via SIG - daml-tooling, financial-workflows-composability, regulatory-compliance (contact: dev-fund@canton.foundation, SIG directory) |
+| SIG | daml-tooling, financial-workflows-composability, regulatory-compliance |
+| Labels | daml-tooling |
+| Co-Author | - |
 
 ---
 
